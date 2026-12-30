@@ -1,6 +1,15 @@
 [submodule "HGFEM"]
 	path = HGFEM
-	url = https://github.com/hanghang3/GallopingSIM-HGFEM.git
+	url = ../GallopingSIM-HGFEM.git
 [submodule "Import"]
 	path = Import
-	url = https://github.com/hanghang3/GallopingSIM-Import.git
+	url = ../GallopingSIM-Import.git
+[submodule "Export"]
+	path = Export
+	url = ../GallopingSIM-Export.git
+[submodule "Utility"]
+	path = Utility
+	url = ../GallopingSIM-Utility.git
+[submodule "TestData"]
+	path = TestData
+	url = ../GallopingSIM-TestData.git
