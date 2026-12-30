@@ -13,9 +13,14 @@ set(CMAKE_CXX_STANDARD 17)
 
 # 变量设置
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_SOURCE_DIR}/bin)
-set(HGFEM_MainDir ${CMAKE_SOURCE_DIR}/HGFEM/Main)
-set(ElementCalculator_Dir ${CMAKE_SOURCE_DIR}/HGFEM/ElementCalculator)
 
 # 添加子目录
+include(CTest)
+if(NOT EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/HGFEM/CMakeLists.txt")
+    message(FATAL_ERROR "Missing HGFEM. Run git submodule update --init --recursive")
+endif()
 add_subdirectory(HGFEM)
+if(BUILD_TESTING)
+    add_subdirectory(Tests)
+endif()
 
